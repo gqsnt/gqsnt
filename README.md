@@ -1,21 +1,18 @@
 # Canarit
 
-I build developer tools and systems with a particular interest in **the shape of an interface**, the guarantees behind it, and the cost of using it.
+I build web applications, libraries and systems. I care about how software represents a problem, how people use it, and the cost of making it work.
 
-Most of my current work is in Rust; Axylo is a TypeScript library.
+My background is full-stack web development; my recent personal projects focus on Rust and TypeScript.
 
-## Current projects
+[**Explore my portfolio**](https://gqsnt.github.io/) · [Try Axylo](https://gqsnt.github.io/axylo/) · [Explore Concord](https://github.com/gqsnt/concord_api/blob/main/docs/design/why.md)
 
-| Project | What it is | Start here |
-| --- | --- | --- |
-| [**Concord**](https://github.com/gqsnt/concord_api) | A Rust macro that turns a nested HTTP API description into a typed client over `reqwest`. The declaration and the generated client both follow the API's domain. | [Design rationale](https://github.com/gqsnt/concord_api/blob/main/docs/design/why.md) |
-| [**Axylo**](https://github.com/gqsnt/axylo) | An SVG-first, modular TypeScript chart library with accessible defaults, zero runtime dependencies, and measured performance. | [Live experiences](https://gqsnt.github.io/axylo/) · [Performance](https://gqsnt.github.io/axylo/performance/) |
-| [**Carve**](https://github.com/gqsnt/carve) | A standalone Rust surf and bunnyhop engine built around fixed-tick movement, responsive local practice, timers, replays and multiplayer. Bring your own maps. | [Build and play](https://github.com/gqsnt/carve#build-and-play) |
-| [**Cadre**](https://github.com/gqsnt/cadre) | A Rust application framework on Topcoat and Toasty: one typed application declaration drives HTTP, workers, persistence and integration tests. | [Example applications](https://github.com/gqsnt/cadre#run-a-site) |
+## Selected work
 
-## Selected earlier work
+- **[Concord](https://github.com/gqsnt/concord_api)** · Rust · Release candidate — Describe an HTTP API once and use a typed client that follows its domain.
+- **[Axylo](https://github.com/gqsnt/axylo)** · TypeScript · Preview — SVG-first charts with accessible defaults, composable features and small bundles. [Performance evidence](https://gqsnt.github.io/axylo/performance/).
+- **[BAN–Cadastre](https://github.com/gqsnt/ban_cadastre)** · Rust · Data engineering — National address and parcel matching, with explicit confidence categories and reproducible QA on 93.45 million parcels.
+- **[Carve](https://github.com/gqsnt/carve)** · Rust · Alpha — A movement-first surf and bunnyhop engine with shared fixed-tick rules, local practice, timers and replays.
+- **[Ruche](https://github.com/gqsnt/ruche)** · Rust · Historical project — An end-to-end web application exploring SSR, WASM, binary transport and SSE.
+- **[Cadre](https://github.com/gqsnt/cadre)** · Rust · Experimental — One typed application plan for HTTP, persistence, services, background work and tests. [Examples](https://github.com/gqsnt/cadre#run-a-site).
 
-- [**Ruche**](https://github.com/gqsnt/ruche) — an end-to-end Rust web application for League of Legends statistics, exploring SSR, WASM, binary transport and real-time updates.
-- [**BAN–Cadastre Matcher**](https://github.com/gqsnt/ban_cadastre) — a geospatial data pipeline for matching French national address data with cadastral parcels, with reproducible QA and aggregation.
-
-The repository documentation is the source of truth for project status, limitations and benchmarks.
+The linked projects document their current status, limitations and evidence.
